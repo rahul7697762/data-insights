@@ -1,0 +1,22 @@
+
+> bharat-insight@0.1.0 build
+> next build
+
+▲ Next.js 16.1.6 (Turbopack)
+
+⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+  Creating an optimized production build ...
+✓ Compiled successfully in 6.3s
+  Running TypeScript ...
+Failed to compile.
+
+./app/api/chat/route.ts:28:17
+Type error: Property 'toDataStreamResponse' does not exist on type 'StreamTextResult<ToolSet, Output<string, string, never>>'. Did you mean 'toTextStreamResponse'?
+
+[0m [90m 26 |[39m   })[33m;[39m
+ [90m 27 |[39m
+[31m[1m>[22m[39m[90m 28 |[39m   [36mreturn[39m result[33m.[39mtoDataStreamResponse()[33m;[39m
+ [90m    |[39m                 [31m[1m^[22m[39m
+ [90m 29 |[39m }
+ [90m 30 |[39m[0m
+Next.js build worker exited with code: 1 and signal: null
